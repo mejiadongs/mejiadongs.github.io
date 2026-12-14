@@ -146,6 +146,10 @@ body:not(:has(.news-card)) a[href="#news"] { display: none; }
 .publication-item > a { display: grid; width: 30px; height: 30px; place-items: center; border: 1px solid var(--line); background: white; border-radius: 50%; font-size: 12px; transition: .18s ease; }
 .publication-item > a:hover { color: white; background: var(--ink); border-color: var(--ink); }
 
+.archive-heading { margin: 0 0 8px; font-size: 15px; font-weight: 700; }
+.archive-pending { margin-bottom: 24px; }
+.archive-pending h4 { margin: 0; font-size: 14px; line-height: 1.48; }
+.archive-pending h4 a:hover, .archive-pending h4 a:focus-visible { color: var(--blue); text-decoration: underline; }
 .publication-archive { border-top: 1px solid var(--line); }
 .archive-year { border-bottom: 1px solid var(--line); }
 .archive-year summary { padding: 12px 0; color: var(--ink); cursor: pointer; font-weight: 700; }
