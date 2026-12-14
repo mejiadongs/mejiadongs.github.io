@@ -155,7 +155,7 @@ body:not(:has(.news-card)) a[href="#news"] { display: none; }
 .archive-year li + li { border-top: 1px solid var(--line); }
 .archive-year li a { font-size: 14px; font-weight: 650; }
 .archive-year li a:hover, .archive-year li a:focus-visible { color: var(--blue); text-decoration: underline; }
-.archive-meta, .archive-status { color: var(--ink-soft); font-size: 12px; }
+.archive-meta { color: var(--ink-soft); font-size: 12px; }
 .archive-meta span { display: inline-block; margin-left: 10px; }
 
 .toolkit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }

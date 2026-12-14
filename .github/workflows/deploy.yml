@@ -30,6 +30,9 @@ jobs:
         with:
           enablement: true
 
+      - name: Render published papers
+        run: python3 bin/render_publications.py
+
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
