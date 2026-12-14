@@ -7,7 +7,6 @@ on:
   workflow_dispatch:
 
 permissions:
-  actions: read
   contents: read
   pages: write
   id-token: write
@@ -17,11 +16,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
+    outputs:
+      artifact_name: ${{ env.PAGES_ARTIFACT }}
     env:
       PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
     steps:
@@ -37,33 +35,25 @@ jobs:
         run: python3 bin/render_publications.py
 
       - name: Upload site
-        id: upload
         uses: actions/upload-pages-artifact@v4
         with:
           name: ${{ env.PAGES_ARTIFACT }}
           path: ./dist
 
-      - name: Wait for the site artifact to be available
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          UPLOADED_ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
-        run: |
-          # The Pages deploy action discovers uploads through the Actions REST API.
-          for delay in 0 2 4 8 16 16; do
-            sleep "$delay"
-            if artifact_id=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
-                -f name="$PAGES_ARTIFACT" --jq '.artifacts[] | select(.expired == false) | .id') &&
-                [[ -n "$UPLOADED_ARTIFACT_ID" && "$artifact_id" == "$UPLOADED_ARTIFACT_ID" ]]; then
-              exit 0
-            fi
-          done
-          echo "The uploaded Pages artifact did not become visible to the Actions API." >&2
-          exit 1
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # Artifact lookup can lag even after a successful upload (actions/deploy-pages#451).
+      - name: Allow the artifact to propagate
+        run: sleep 20
 
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: ${{ env.PAGES_ARTIFACT }}
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
 
