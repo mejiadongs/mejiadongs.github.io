@@ -1,0 +1,471 @@
+[
+  {
+    "year": 2026,
+    "journal": "Advanced Materials",
+    "title": "Engineering Electronic Radial Effects for Fast Li+ Transport in Solid-State Electrolytes",
+    "doi": "10.1002/adma.202520337",
+    "role": "first"
+  },
+  {
+    "year": 2026,
+    "journal": "Batteries",
+    "title": "Microwave-Assisted Thermal Regeneration Enables Direct Recycling of Spent LiFePO4 Cathodes via Phase Restoration and Polarization Suppression",
+    "doi": "10.3390/batteries12110502",
+    "role": "last-corresponding"
+  },
+  {
+    "year": 2026,
+    "journal": "ACS Energy Letters",
+    "title": "Bridging Anode and Cathode Interfaces: Integrated Interfacial Strategies for Aqueous Metal–Air Batteries",
+    "doi": "10.1021/acsenergylett.5c04296",
+    "position": "3/7"
+  },
+  {
+    "year": 2026,
+    "journal": "ACS Nano",
+    "title": "Janus-like WC–Co Heterostructures Enable Orbital-Level Modulation for Durable Seawater Zinc–Air Batteries",
+    "doi": "10.1021/acsnano.6c06143",
+    "position": "6/7"
+  },
+  {
+    "year": 2026,
+    "journal": "Future Batteries",
+    "title": "An additive-free approach for restoring the performance of vanadium redox flow batteries affected by V2O5 precipitation",
+    "doi": "10.1016/j.fub.2025.100130",
+    "position": "7/9"
+  },
+  {
+    "year": 2026,
+    "journal": "Materials Today",
+    "title": "The role of atomic strain in medium-entropy single-atom catalysts for solid-state lithium-sulfur batteries",
+    "doi": "10.1016/j.mattod.2026.103313",
+    "position": "3/7"
+  },
+  {
+    "year": 2026,
+    "journal": "Nature Communications",
+    "title": "Balanced-state electrolytes overcome crossover in vanadium redox flow batteries",
+    "doi": "10.1038/s41467-026-70872-8",
+    "position": "6/12"
+  },
+  {
+    "year": 2025,
+    "journal": "Nano Letters",
+    "title": "Machine-Learning-Guided Screening of Advantageous Solvents for Solid Polymer Electrolytes in Lithium Metal Batteries",
+    "doi": "10.1021/acs.nanolett.5c00797",
+    "role": "first"
+  },
+  {
+    "year": 2025,
+    "journal": "Angewandte Chemie International Edition",
+    "title": "Engineering d–p Orbital Hybridization in a Single-Atom-Based Solid-State Electrolyte for Lithium-Metal Batteries",
+    "doi": "10.1002/anie.202419367",
+    "role": "first"
+  },
+  {
+    "year": 2025,
+    "journal": "ACS Applied Energy Materials",
+    "title": "Balanced s–p Hybridization Induces Phonon Softening and Superionic Conductivity in Halogen-Doped Li10SiP2S12",
+    "doi": "10.1021/acsaem.5c02704",
+    "role": "co-first"
+  },
+  {
+    "year": 2025,
+    "journal": "ACS Energy Letters",
+    "title": "Role of s–p Orbital Hybridization in Enhancing the Lithium-Ion Conductivity of Antiperovskite Li3−xOHxCl Solid Electrolytes",
+    "doi": "10.1021/acsenergylett.5c00583",
+    "role": "co-first"
+  },
+  {
+    "year": 2025,
+    "journal": "ACS Energy Letters",
+    "title": "Raising the Redox Potential in a Quinone-Based Positive Organic Cathode via Space Charge Modulation",
+    "doi": "10.1021/acsenergylett.4c03283",
+    "position": "3/8"
+  },
+  {
+    "year": 2025,
+    "journal": "ACS Energy Letters",
+    "title": "Voltage Regulation of Conjugated Coordination Polymer Electrodes via 3d Orbital Electron Control in Metal Ions",
+    "doi": "10.1021/acsenergylett.5c02520",
+    "position": "4/11"
+  },
+  {
+    "year": 2025,
+    "journal": "Advanced Energy Materials",
+    "title": "Enhanced Interphase Ion Transport via Charge-Rich Space Charge Layers for Ultra-Stable Solid-State Lithium Metal Batteries",
+    "doi": "10.1002/aenm.202402746",
+    "position": "5/8"
+  },
+  {
+    "year": 2025,
+    "journal": "Advanced Functional Materials",
+    "title": "Engineering Molecule-Designed In Situ Polymerization on Al-Doped Molecular-Sieve Framework Enables Robust Quasi-Solid-State Lithium Batteries",
+    "doi": "10.1002/adfm.202415298",
+    "position": "5/9"
+  },
+  {
+    "year": 2025,
+    "journal": "Advanced Materials",
+    "title": "Active-Site-Switching in Medium-Entropy Metal Sulfides for Wide-Temperature High-Power Zn-Air Pouch Cells",
+    "doi": "10.1002/adma.202503500",
+    "position": "3/8"
+  },
+  {
+    "year": 2025,
+    "journal": "Advanced Materials",
+    "title": "Developing Quasi-Solid-State Ether-Based Electrolytes with Trifluorotoluylation Ionic Liquids for High Voltage Lithium Metal Batteries",
+    "doi": "10.1002/adma.202501006",
+    "position": "4/10"
+  },
+  {
+    "year": 2025,
+    "journal": "Journal of Energy Chemistry",
+    "title": "Operando quantitatively analyses of polarizations in all-vanadium flow batteries",
+    "doi": "10.1016/j.jechem.2025.01.049",
+    "position": "3/11"
+  },
+  {
+    "year": 2025,
+    "journal": "Journal of Materials Chemistry A",
+    "title": "High-throughput computation and machine learning screening of van der Waals heterostructures for Z-scheme photocatalysis",
+    "doi": "10.1039/d4ta07683d",
+    "position": "7/9"
+  },
+  {
+    "year": 2025,
+    "journal": "Journal of the American Chemical Society",
+    "title": "Ampere-Hour-Scale Quasi-Solid-State Zinc–Air Batteries with a Wide Operating Temperature Range (−50 to 60 °C)",
+    "doi": "10.1021/jacs.4c16807",
+    "position": "5/8"
+  },
+  {
+    "year": 2025,
+    "journal": "Journal of the American Chemical Society",
+    "title": "Upgrading Ion Migration and Interface Chemistry via a Cyano-Containing COF in a Single-Ion Conductive Polymer toward High-Voltage Lithium–Metal Batteries",
+    "doi": "10.1021/jacs.5c08267",
+    "position": "4/10"
+  },
+  {
+    "year": 2025,
+    "journal": "Nature Communications",
+    "title": "Puzzle-like molecular assembly of non-flammable solid-state polymer electrolytes for safe and high-voltage lithium metal batteries",
+    "doi": "10.1038/s41467-025-63439-6",
+    "position": "7/10"
+  },
+  {
+    "year": 2024,
+    "journal": "Energy & Environmental Science",
+    "title": "Revisiting the unified principle for single-atom electrocatalysts in the sulfur reduction reaction: from liquid to solid-state electrolytes",
+    "doi": "10.1039/D4EE01885K",
+    "role": "co-first"
+  },
+  {
+    "year": 2024,
+    "journal": "Small",
+    "title": "Engineering Non-precious Trifunctional Cobalt-Based Electrocatalysts for Industrial Water Splitting and Ultra-High-Temperature Flexible Zinc-Air Battery",
+    "doi": "10.1002/smll.202308355",
+    "position": "2/7"
+  },
+  {
+    "year": 2024,
+    "journal": "Small",
+    "title": "Grafting a Polymer Coating Layer onto Li1.2Ni0.13Co0.13Mn0.54O2 Cathode by Benzene Diazonium Salts to Facilitate the Cycling Performance and High-Voltage Stability",
+    "doi": "10.1002/smll.202305606",
+    "position": "6/10"
+  },
+  {
+    "year": 2024,
+    "journal": "Small",
+    "title": "Spontaneous Built-In Electric Field in C3N4-CoSe2 Modified Multifunctional Separator with Accelerating Sulfur Evolution Kinetics and Li Deposition for Lithium-Sulfur Batteries",
+    "doi": "10.1002/smll.202309717",
+    "position": "3/8"
+  },
+  {
+    "year": 2023,
+    "journal": "ACS Catalysis",
+    "title": "Data-Driven Discovery of Transition Metal Dichalcogenide-Based Z-Scheme Photocatalytic Heterostructures",
+    "doi": "10.1021/acscatal.3c02315",
+    "position": "5/7"
+  },
+  {
+    "year": 2023,
+    "journal": "Angewandte Chemie International Edition",
+    "title": "Nine-Electron Transfer of Binder Synergistic π-d Conjugated Coordination Polymers as High-Performance Lithium Storage Materials",
+    "doi": "10.1002/anie.202215864",
+    "position": "2/8"
+  },
+  {
+    "year": 2023,
+    "journal": "Batteries",
+    "title": "Lithiophilic Quinone Lithium Salt Formed by Tetrafluoro-1,4-Benzoquinone Guides Uniform Lithium Deposition to Stabilize the Interface of Anode and PVDF-Based Solid Electrolytes",
+    "doi": "10.3390/batteries9060322",
+    "position": "5/11"
+  },
+  {
+    "year": 2023,
+    "journal": "Journal of Power Sources",
+    "title": "Lithiophilic single-atom Co on carbon nanosheets synergistically modulates Li deposition enable dendrite-free lithium metal batteries",
+    "doi": "10.1016/j.jpowsour.2022.232474",
+    "position": "3/8"
+  },
+  {
+    "year": 2022,
+    "journal": "Small",
+    "title": "In-Situ Synthesis of Carbon-Encapsulated Atomic Cobalt as Highly Efficient Polysulfide Electrocatalysts for Highly Stable Lithium–Sulfur Batteries",
+    "doi": "10.1002/smll.202106640",
+    "role": "co-first"
+  },
+  {
+    "year": 2022,
+    "journal": "ACS Applied Energy Materials",
+    "title": "Synergistic Effect of Lithium Salts with Fillers and Solvents in Composite Electrolytes for Superior Room-Temperature Solid-State Lithium Batteries",
+    "doi": "10.1021/acsaem.1c04001",
+    "position": "4/10"
+  },
+  {
+    "year": 2022,
+    "journal": "ACS Applied Materials & Interfaces",
+    "title": "Uniform In Situ Grown ZIF-L Layer for Suppressing Hydrogen Evolution and Homogenizing Zn Deposition in Aqueous Zn-Ion Batteries",
+    "doi": "10.1021/acsami.2c11313",
+    "position": "5/7"
+  },
+  {
+    "year": 2022,
+    "journal": "Advanced Materials",
+    "title": "Advances in the Development of Single-Atom Catalysts for High-Energy-Density Lithium–Sulfur Batteries",
+    "doi": "10.1002/adma.202200102",
+    "position": "2/8"
+  },
+  {
+    "year": 2022,
+    "journal": "Advanced Science",
+    "title": "Defect-Induced Dense Amorphous/Crystalline Heterophase Enables High-Rate and Ultrastable Sodium Storage",
+    "doi": "10.1002/advs.202205575",
+    "position": "5/9"
+  },
+  {
+    "year": 2022,
+    "journal": "Applied Physics Letters",
+    "title": "Carbon nanofibers embedded with tiny CoNi bimetals as the functional interlayer for high-performance lithium–sulfur batteries",
+    "doi": "10.1063/5.0123348",
+    "position": "3/5"
+  },
+  {
+    "year": 2022,
+    "journal": "Journal of Alloys and Compounds",
+    "title": "Scalable synthesis of Li2GeO3/expanded graphite as a high-performance anode for Li-ion batteries",
+    "doi": "10.1016/j.jallcom.2021.162893",
+    "position": "6/9"
+  },
+  {
+    "year": 2022,
+    "journal": "Nano Energy",
+    "title": "Boosting fast and stable symmetric sodium-ion storage by synergistic engineering and amorphous structure",
+    "doi": "10.1016/j.nanoen.2022.107481",
+    "position": "3/9"
+  },
+  {
+    "year": 2022,
+    "journal": "Rare Metals",
+    "title": "Functional catalysts for polysulfide conversion in Li–S batteries: from micro/nanoscale to single atom",
+    "doi": "10.1007/s12598-021-01865-3",
+    "position": "2/7"
+  },
+  {
+    "year": 2022,
+    "journal": "Science China Materials",
+    "title": "General construction of lithiophilic 3D skeleton for dendrite-free lithium metal anode via a versatile MOF-derived route",
+    "doi": "10.1007/s40843-021-1764-x",
+    "position": "5/8"
+  },
+  {
+    "year": 2021,
+    "journal": "Advanced Energy Materials",
+    "title": "Unraveling the Catalytic Activity of Fe-Based Compounds toward Li2Sx in Li–S Chemical System from d–p Bands",
+    "doi": "10.1002/aenm.202100673",
+    "role": "first"
+  },
+  {
+    "year": 2021,
+    "journal": "Advanced Energy and Sustainability Research",
+    "title": "Surface/Interface Structure and Chemistry of Lithium–Sulfur Batteries: From Density Functional Theory Calculations’ Perspective",
+    "doi": "10.1002/aesr.202100007",
+    "role": "first"
+  },
+  {
+    "year": 2021,
+    "journal": "ACS Applied Materials & Interfaces",
+    "title": "Freestanding Sodium Vanadate/Carbon Nanotube Composite Cathodes with Excellent Structural Stability and High Rate Capability for Sodium-Ion Batteries",
+    "doi": "10.1021/acsami.0c21328",
+    "position": "4/9"
+  },
+  {
+    "year": 2021,
+    "journal": "Acta Metallurgica Sinica (English Letters)",
+    "title": "Facile Synthesis of Yolk–Shell Bi@C Nanospheres with Superior Li-ion Storage Performances",
+    "doi": "10.1007/s40195-020-01117-w",
+    "position": "5/7"
+  },
+  {
+    "year": 2021,
+    "journal": "Angewandte Chemie International Edition",
+    "title": "Ultralow Volume Change of P2-Type Layered Oxide Cathode for Na-Ion Batteries with Controlled Phase Transition by Regulating Distribution of Na+",
+    "doi": "10.1002/anie.202108109",
+    "position": "2/11"
+  },
+  {
+    "year": 2021,
+    "journal": "Energy & Environmental Materials",
+    "title": "MnO Stabilized in Carbon-Veiled Multivariate Manganese Oxides as High-Performance Cathode Material for Aqueous Zn-Ion Batteries",
+    "doi": "10.1002/eem2.12142",
+    "position": "4/6"
+  },
+  {
+    "year": 2021,
+    "journal": "Journal of Energy Chemistry",
+    "title": "Interface engineering for composite cathodes in sulfide-based all-solid-state lithium batteries",
+    "doi": "10.1016/j.jechem.2020.12.017",
+    "position": "6/8"
+  },
+  {
+    "year": 2021,
+    "journal": "Journal of Materials Chemistry A",
+    "title": "A nanorod-like Ni-rich layered cathode with enhanced Li+ diffusion pathways for high-performance lithium-ion batteries",
+    "doi": "10.1039/d0ta10608a",
+    "position": "3/10"
+  },
+  {
+    "year": 2021,
+    "journal": "Nanoscale",
+    "title": "Electrocatalytic desalination with CO2 reduction and O2 evolution",
+    "doi": "10.1039/d1nr02578c",
+    "position": "8/10"
+  },
+  {
+    "year": 2021,
+    "journal": "The Journal of Physical Chemistry Letters",
+    "title": "Direct Detection and Visualization of the H+ Reaction Process in a VO2 Cathode for Aqueous Zinc-Ion Batteries",
+    "doi": "10.1021/acs.jpclett.1c01776",
+    "position": "7/11"
+  },
+  {
+    "year": 2020,
+    "journal": "ACS Applied Materials & Interfaces",
+    "title": "Solvent-Free Method Prepared a Sandwich-like Nanofibrous Membrane-Reinforced Polymer Electrolyte for High-Performance All-Solid-State Lithium Batteries",
+    "doi": "10.1021/acsami.0c02291",
+    "position": "6/9"
+  },
+  {
+    "year": 2020,
+    "journal": "Advanced Functional Materials",
+    "title": "Regulating Lithium Nucleation and Deposition via MOF-Derived Co@C-Modified Carbon Cloth for Stable Li Metal Anode",
+    "doi": "10.1002/adfm.201909159",
+    "position": "2/10"
+  },
+  {
+    "year": 2020,
+    "journal": "ChemElectroChem",
+    "title": "A Scalable Approach to Na2FeP2O7@Carbon/Expanded Graphite as a Low-Cost and High-Performance Cathode for Sodium-Ion Batteries",
+    "doi": "10.1002/celc.202001087",
+    "position": "5/8"
+  },
+  {
+    "year": 2020,
+    "journal": "Chemistry – A European Journal",
+    "title": "Fe3O4@C Nanotubes Grown on Carbon Fabric as a Free-Standing Anode for High-Performance Li-Ion Batteries",
+    "doi": "10.1002/chem.202002938",
+    "position": "2/7"
+  },
+  {
+    "year": 2020,
+    "journal": "Chemistry – A European Journal",
+    "title": "Recent Progress in Organic–Inorganic Composite Solid Electrolytes for All-Solid-State Lithium Batteries",
+    "doi": "10.1002/chem.201904461",
+    "position": "8/9"
+  },
+  {
+    "year": 2020,
+    "journal": "Ionics",
+    "title": "Mechanistic insight into the role of N-doped carbon matrix in electrospun binder-free Si@C composite anode for lithium-ion batteries",
+    "doi": "10.1007/s11581-020-03484-x",
+    "position": "7/7"
+  },
+  {
+    "year": 2020,
+    "journal": "Journal of Materials Science & Technology",
+    "title": "Recent progress of flexible sulfur cathode based on carbon host for lithium-sulfur batteries",
+    "doi": "10.1016/j.jmst.2019.09.037",
+    "position": "6/7"
+  },
+  {
+    "year": 2020,
+    "journal": "Nanomaterials",
+    "title": "Ni-Rich Layered Oxide with Preferred Orientation (110) Plane as a Stable Cathode Material for High-Energy Lithium-Ion Batteries",
+    "doi": "10.3390/nano10122495",
+    "position": "3/9"
+  },
+  {
+    "year": 2020,
+    "journal": "Small",
+    "title": "B,N Codoped Graphitic Nanotubes Loaded with Co Nanoparticles as Superior Sulfur Host for Advanced Li–S Batteries",
+    "doi": "10.1002/smll.201906634",
+    "position": "2/11"
+  },
+  {
+    "year": 2019,
+    "journal": "ACS Nano",
+    "title": "Mechanistic Understanding of Metal Phosphide Host for Sulfur Cathode in High-Energy-Density Lithium–Sulfur Batteries",
+    "doi": "10.1021/acsnano.9b02903",
+    "role": "first"
+  },
+  {
+    "year": 2019,
+    "journal": "Advanced Materials",
+    "title": "Self-Supported and Flexible Sulfur Cathode Enabled via Synergistic Confinement for High-Energy-Density Lithium–Sulfur Batteries",
+    "doi": "10.1002/adma.201902228",
+    "position": "2/13"
+  },
+  {
+    "year": 2019,
+    "journal": "Chemistry – A European Journal",
+    "title": "Facile Synthesis of Peapod-Like Cu3Ge/Ge@C as a High-Capacity and Long-Life Anode for Li-Ion Batteries",
+    "doi": "10.1002/chem.201901629",
+    "position": "5/10"
+  },
+  {
+    "year": 2018,
+    "journal": "Chemistry – A European Journal",
+    "title": "Nanoconfined Oxidation Synthesis of N-Doped Carbon Hollow Spheres and MnO2 Encapsulated Sulfur Cathode for Superior Li-S Batteries",
+    "doi": "10.1002/chem.201704590",
+    "role": "first"
+  },
+  {
+    "year": 2017,
+    "journal": "ACS Nano",
+    "title": "Robust Pitaya-Structured Pyrite as High Energy Density Cathode for High-Rate Lithium Batteries",
+    "doi": "10.1021/acsnano.7b03530",
+    "position": "4/9"
+  },
+  {
+    "year": 2016,
+    "journal": "Electrochimica Acta",
+    "title": "Magnetic PSA-Fe3O4@C 3D mesoporous microsphere as anode for lithium ion batteries",
+    "doi": "10.1016/j.electacta.2015.10.023",
+    "position": "3/6"
+  },
+  {
+    "year": 2016,
+    "journal": "Journal of Solid State Electrochemistry",
+    "title": "One-pot facile co-precipitation synthesis of the layered Li1+x(Mn0.6Ni0.2Co0.2)1−xO2 as cathode materials with outstanding performance for lithium-ion batteries",
+    "doi": "10.1007/s10008-015-3006-5",
+    "position": "7/7"
+  },
+  {
+    "year": 2015,
+    "journal": "华南师范大学学报（自然科学版）",
+    "title": "不同锂源对富锂锰基Li1.133Mn0.466Ni0.2Co0.2O2正极材料性能的影响研究",
+    "doi": "10.6054/j.jscnun.2015.08.009",
+    "position": "2/5"
+  }
+]
